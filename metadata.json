@@ -1,0 +1,6 @@
+{
+  "name": "Modal Code Studio",
+  "description": "Studio di sviluppo modal in codice puro HTML/CSS/JS con template pronti per siti, immagini, app ed edizioni avanzate, editor live e anteprima sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
